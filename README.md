@@ -79,7 +79,7 @@ Dashboard criado no Looker Studio com:
 - Gráficos de correlação renda vs inadimplência.
 - Tendência histórica.
 
-🔗 Link para o Dashboard: INSERIR_LINK_AQUI
+🔗 Link para o Dashboard: https://lookerstudio.google.com/reporting/d9b48d7c-1f88-4544-8bee-3cc2276a5d8c
 
 ---
 
